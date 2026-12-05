@@ -1,0 +1,1 @@
+-keepclassmembers class com.mexaclic.ads.** { @android.webkit.JavascriptInterface <methods>; }

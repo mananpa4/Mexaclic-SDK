@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application>
+        <activity android:name="com.mexaclic.ads.MexaclicAdActivity" android:exported="false" android:excludeFromRecents="true" android:hardwareAccelerated="true"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:enableOnBackInvokedCallback="true" android:theme="@android:style/Theme.Material.NoActionBar" />
+    </application>
+</manifest>

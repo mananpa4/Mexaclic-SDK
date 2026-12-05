@@ -1,0 +1,5 @@
+# JitPack: compila solo la biblioteca y la instala en el repositorio Maven local de donde JitPack la sirve.
+jdk:
+  - openjdk21
+install:
+  - ./gradlew :mexaclic-ads:publishReleasePublicationToMavenLocal -Pgroup=$GROUP -Pversion=$VERSION --no-daemon --stacktrace
