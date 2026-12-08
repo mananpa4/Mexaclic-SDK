@@ -5,7 +5,7 @@
 Muestra anuncios de la red [MEXACLIC](https://mexaclic.com) en tu app: banners, nativos, intersticiales, recompensados y App open.
 
 - Sin dependencias: solo usa el framework de Android. No necesita AndroidX ni Google Play Services.
-- Requisitos: Android 8.0 o superior (minSdk 26) y Java 17.
+- Requisitos: Android 8.0 o superior (minSdk 26), Java 17 y que tu app compile con `compileSdk = 37` o superior.
 
 ## Instalación con JitPack
 
